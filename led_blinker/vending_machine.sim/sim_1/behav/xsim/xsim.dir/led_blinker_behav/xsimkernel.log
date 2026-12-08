@@ -1,0 +1,7 @@
+Running: xsim.dir/led_blinker_behav/xsimk.exe -simmode gui -wdb led_blinker_behav.wdb -simrunnum 0 -socket 50823
+Design successfully loaded
+Design Loading Memory Usage: 19556 KB (Peak: 19556 KB)
+Design Loading CPU Usage: 155 ms
+Simulation completed
+Simulation Memory Usage: 20248 KB (Peak: 20248 KB)
+Simulation CPU Usage: 187 ms

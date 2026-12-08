@@ -1,0 +1,30 @@
+Time resolution is 1 ps
+Time=0 | clk=0 | count=0 | led=0
+Time=5000 | clk=1 | count=1 | led=0
+Time=10000 | clk=0 | count=1 | led=0
+Time=15000 | clk=1 | count=2 | led=0
+Time=20000 | clk=0 | count=2 | led=0
+Time=25000 | clk=1 | count=3 | led=0
+Time=30000 | clk=0 | count=3 | led=0
+Time=35000 | clk=1 | count=4 | led=0
+Time=40000 | clk=0 | count=4 | led=0
+Time=45000 | clk=1 | count=0 | led=1
+Time=50000 | clk=0 | count=0 | led=1
+Time=55000 | clk=1 | count=1 | led=1
+Time=60000 | clk=0 | count=1 | led=1
+Time=65000 | clk=1 | count=2 | led=1
+Time=70000 | clk=0 | count=2 | led=1
+Time=75000 | clk=1 | count=3 | led=1
+Time=80000 | clk=0 | count=3 | led=1
+Time=85000 | clk=1 | count=4 | led=1
+Time=90000 | clk=0 | count=4 | led=1
+Time=95000 | clk=1 | count=0 | led=0
+Time=100000 | clk=0 | count=0 | led=0
+Time=105000 | clk=1 | count=1 | led=0
+Time=110000 | clk=0 | count=1 | led=0
+Time=115000 | clk=1 | count=2 | led=0
+$finish called at time : 120 ns : File "C:/Users/mujta/Desktop/verilog code/vending_machine/vending_machine.srcs/sim_1/new/led_blinker_tb.v" Line 34
+The current simulation has finished. Please use 'restart' to begin a new simulation.
+$finish called at time : 120 ns : File "C:/Users/mujta/Desktop/verilog code/vending_machine/vending_machine.srcs/sim_1/new/led_blinker_tb.v" Line 34
+The current simulation has finished. Please use 'restart' to begin a new simulation.
+$finish called at time : 120 ns : File "C:/Users/mujta/Desktop/verilog code/vending_machine/vending_machine.srcs/sim_1/new/led_blinker_tb.v" Line 34
