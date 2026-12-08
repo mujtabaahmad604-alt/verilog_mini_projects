@@ -1,0 +1,120 @@
+Time resolution is 1 ps
+Time=0 | Clock=0 | Q=00 | Count= 0 | Enable=0
+Time=5000 | Clock=1 | Q=00 | Count= 1 | Enable=0
+Time=10000 | Clock=0 | Q=00 | Count= 1 | Enable=0
+Time=15000 | Clock=1 | Q=00 | Count= 2 | Enable=0
+Time=20000 | Clock=0 | Q=00 | Count= 2 | Enable=0
+Time=25000 | Clock=1 | Q=00 | Count= 3 | Enable=0
+Time=30000 | Clock=0 | Q=00 | Count= 3 | Enable=0
+Time=35000 | Clock=1 | Q=00 | Count= 4 | Enable=0
+Time=40000 | Clock=0 | Q=00 | Count= 4 | Enable=0
+Time=45000 | Clock=1 | Q=00 | Count= 5 | Enable=0
+Time=50000 | Clock=0 | Q=00 | Count= 5 | Enable=0
+Time=55000 | Clock=1 | Q=00 | Count= 6 | Enable=0
+Time=60000 | Clock=0 | Q=00 | Count= 6 | Enable=0
+Time=65000 | Clock=1 | Q=00 | Count= 7 | Enable=0
+Time=70000 | Clock=0 | Q=00 | Count= 7 | Enable=0
+Time=75000 | Clock=1 | Q=00 | Count= 8 | Enable=0
+Time=80000 | Clock=0 | Q=00 | Count= 8 | Enable=0
+Time=85000 | Clock=1 | Q=00 | Count= 9 | Enable=0
+Time=90000 | Clock=0 | Q=00 | Count= 9 | Enable=0
+Time=95000 | Clock=1 | Q=00 | Count=10 | Enable=0
+Time=100000 | Clock=0 | Q=00 | Count=10 | Enable=0
+Time=105000 | Clock=1 | Q=00 | Count=11 | Enable=0
+Time=110000 | Clock=0 | Q=00 | Count=11 | Enable=0
+Time=115000 | Clock=1 | Q=00 | Count=12 | Enable=0
+Time=120000 | Clock=0 | Q=00 | Count=12 | Enable=0
+Time=125000 | Clock=1 | Q=00 | Count=13 | Enable=0
+Time=130000 | Clock=0 | Q=00 | Count=13 | Enable=0
+Time=135000 | Clock=1 | Q=00 | Count=14 | Enable=0
+Time=140000 | Clock=0 | Q=00 | Count=14 | Enable=0
+Time=145000 | Clock=1 | Q=00 | Count=15 | Enable=0
+Time=150000 | Clock=0 | Q=00 | Count=15 | Enable=0
+Time=155000 | Clock=1 | Q=00 | Count=16 | Enable=0
+Time=160000 | Clock=0 | Q=00 | Count=16 | Enable=0
+Time=165000 | Clock=1 | Q=00 | Count=17 | Enable=0
+Time=170000 | Clock=0 | Q=00 | Count=17 | Enable=0
+Time=175000 | Clock=1 | Q=00 | Count=18 | Enable=0
+Time=180000 | Clock=0 | Q=00 | Count=18 | Enable=0
+Time=185000 | Clock=1 | Q=00 | Count=19 | Enable=0
+Time=190000 | Clock=0 | Q=00 | Count=19 | Enable=0
+Time=195000 | Clock=1 | Q=00 | Count=20 | Enable=0
+Time=200000 | Clock=0 | Q=00 | Count=20 | Enable=0
+Time=205000 | Clock=1 | Q=00 | Count=21 | Enable=0
+Time=210000 | Clock=0 | Q=00 | Count=21 | Enable=0
+Time=215000 | Clock=1 | Q=00 | Count=22 | Enable=0
+Time=220000 | Clock=0 | Q=00 | Count=22 | Enable=0
+Time=225000 | Clock=1 | Q=00 | Count=23 | Enable=0
+Time=230000 | Clock=0 | Q=00 | Count=23 | Enable=0
+Time=235000 | Clock=1 | Q=00 | Count=24 | Enable=0
+Time=240000 | Clock=0 | Q=00 | Count=24 | Enable=0
+Time=245000 | Clock=1 | Q=00 | Count=25 | Enable=0
+Time=250000 | Clock=0 | Q=00 | Count=25 | Enable=0
+Time=255000 | Clock=1 | Q=00 | Count=26 | Enable=0
+Time=260000 | Clock=0 | Q=00 | Count=26 | Enable=0
+Time=265000 | Clock=1 | Q=00 | Count=27 | Enable=0
+Time=270000 | Clock=0 | Q=00 | Count=27 | Enable=0
+Time=275000 | Clock=1 | Q=00 | Count=28 | Enable=0
+Time=280000 | Clock=0 | Q=00 | Count=28 | Enable=0
+Time=285000 | Clock=1 | Q=00 | Count=29 | Enable=0
+Time=290000 | Clock=0 | Q=00 | Count=29 | Enable=0
+Time=295000 | Clock=1 | Q=00 | Count=30 | Enable=0
+Time=300000 | Clock=0 | Q=00 | Count=30 | Enable=0
+Time=305000 | Clock=1 | Q=00 | Count=31 | Enable=0
+Time=310000 | Clock=0 | Q=00 | Count=31 | Enable=0
+Time=315000 | Clock=1 | Q=00 | Count=32 | Enable=0
+Time=320000 | Clock=0 | Q=00 | Count=32 | Enable=0
+Time=325000 | Clock=1 | Q=00 | Count= 0 | Enable=1
+Time=330000 | Clock=0 | Q=00 | Count= 0 | Enable=1
+GREEN LIGHT at time 335000
+Time=335000 | Clock=1 | Q=01 | Count= 1 | Enable=0
+Time=340000 | Clock=0 | Q=01 | Count= 1 | Enable=0
+Time=345000 | Clock=1 | Q=01 | Count= 2 | Enable=0
+Time=350000 | Clock=0 | Q=01 | Count= 2 | Enable=0
+Time=355000 | Clock=1 | Q=01 | Count= 3 | Enable=0
+Time=360000 | Clock=0 | Q=01 | Count= 3 | Enable=0
+Time=365000 | Clock=1 | Q=01 | Count= 4 | Enable=0
+Time=370000 | Clock=0 | Q=01 | Count= 4 | Enable=0
+Time=375000 | Clock=1 | Q=01 | Count= 5 | Enable=0
+Time=380000 | Clock=0 | Q=01 | Count= 5 | Enable=0
+Time=385000 | Clock=1 | Q=01 | Count= 6 | Enable=0
+Time=390000 | Clock=0 | Q=01 | Count= 6 | Enable=0
+Time=395000 | Clock=1 | Q=01 | Count= 7 | Enable=0
+Time=400000 | Clock=0 | Q=01 | Count= 7 | Enable=0
+Time=405000 | Clock=1 | Q=01 | Count= 8 | Enable=0
+Time=410000 | Clock=0 | Q=01 | Count= 8 | Enable=0
+Time=415000 | Clock=1 | Q=01 | Count= 9 | Enable=0
+Time=420000 | Clock=0 | Q=01 | Count= 9 | Enable=0
+Time=425000 | Clock=1 | Q=01 | Count=10 | Enable=0
+Time=430000 | Clock=0 | Q=01 | Count=10 | Enable=0
+Time=435000 | Clock=1 | Q=01 | Count=11 | Enable=0
+Time=440000 | Clock=0 | Q=01 | Count=11 | Enable=0
+Time=445000 | Clock=1 | Q=01 | Count=12 | Enable=0
+Time=450000 | Clock=0 | Q=01 | Count=12 | Enable=0
+Time=455000 | Clock=1 | Q=01 | Count=13 | Enable=0
+Time=460000 | Clock=0 | Q=01 | Count=13 | Enable=0
+Time=465000 | Clock=1 | Q=01 | Count=14 | Enable=0
+Time=470000 | Clock=0 | Q=01 | Count=14 | Enable=0
+Time=475000 | Clock=1 | Q=01 | Count=15 | Enable=0
+Time=480000 | Clock=0 | Q=01 | Count=15 | Enable=0
+Time=485000 | Clock=1 | Q=01 | Count=16 | Enable=0
+Time=490000 | Clock=0 | Q=01 | Count=16 | Enable=0
+Time=495000 | Clock=1 | Q=01 | Count= 0 | Enable=1
+Time=500000 | Clock=0 | Q=01 | Count= 0 | Enable=1
+YELLOW LIGHT at time 505000
+Time=505000 | Clock=1 | Q=10 | Count= 1 | Enable=0
+Time=510000 | Clock=0 | Q=10 | Count= 1 | Enable=0
+Time=515000 | Clock=1 | Q=10 | Count= 2 | Enable=0
+Time=520000 | Clock=0 | Q=10 | Count= 2 | Enable=0
+Time=525000 | Clock=1 | Q=10 | Count= 3 | Enable=0
+Time=530000 | Clock=0 | Q=10 | Count= 3 | Enable=0
+Time=535000 | Clock=1 | Q=10 | Count= 4 | Enable=0
+Time=540000 | Clock=0 | Q=10 | Count= 4 | Enable=0
+Time=545000 | Clock=1 | Q=10 | Count= 0 | Enable=1
+Time=550000 | Clock=0 | Q=10 | Count= 0 | Enable=1
+RED LIGHT at time 555000
+Time=555000 | Clock=1 | Q=00 | Count= 1 | Enable=0
+Time=560000 | Clock=0 | Q=00 | Count= 1 | Enable=0
+Time=565000 | Clock=1 | Q=00 | Count= 2 | Enable=0
+Time=570000 | Clock=0 | Q=00 | Count= 2 | Enable=0
+$finish called at time : 575 ns : File "C:/Users/mujta/Desktop/verilog code/traffic_light/traffic_light.srcs/sim_1/new/traffic_light_tb.v" Line 45
